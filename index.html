@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Recanto Guadalupe · Passeio 360° | Coleta Engenharia</title>
+<meta name="description" content="Passeio virtual em 360° pelo projeto da chácara: casa, varandas, área gourmet, piscina e jardim.">
+<meta property="og:title" content="Recanto Guadalupe · Passeio 360°">
+<meta property="og:description" content="Ande pelo projeto como se já estivesse lá: casa, varandas, área gourmet, piscina e jardim. Coleta Engenharia.">
+<meta property="og:image" content="https://tour.coletaengenharia.com/recanto-guadalupe/capa.jpg">
+<meta property="og:url" content="https://tour.coletaengenharia.com/recanto-guadalupe/">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F7F4EE;--paper2:#F1ECE3;--sand:#E7DDCD;--sage:#8F9D87;--sage-d:#66745F;--sage-dd:#4F5B4A;--sage-l:#DCE1D6;--ink:#2F2E2A;--ink2:#55524C;--muted:#6F6B63;--line:#DDD5C7;--serif:"Lora",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--sans)}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:38px;width:auto}
+.brand b{font:500 19px/1 var(--serif);letter-spacing:.01em}
+.brand small{display:block;font:500 10.5px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.hdr-wa{font:500 14px var(--sans);text-decoration:none;color:var(--sage-dd);border:1px solid var(--sage);padding:9px 16px;border-radius:3px;white-space:nowrap}
+.hdr-wa:hover{background:var(--sage-l)}
+.hero{padding-top:64px;padding-bottom:32px}
+.kicker{display:inline-block;font:500 12px/1.5 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--sage-d);margin-bottom:16px}
+h1{font:400 clamp(36px,6vw,62px)/1.06 var(--serif);letter-spacing:-.015em}
+h1 em,h2 em{font-style:italic;color:var(--sage-dd)}
+.lead{max-width:60ch;color:var(--ink2);font-size:17px;margin-top:20px}
+.how{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;color:var(--muted);font-size:14px}
+.how span{display:flex;align-items:center;gap:8px}
+.how i{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--sage-l);color:var(--sage-dd);font-style:normal;font-size:13px;font-weight:600}
+section{padding:20px 0 32px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:26px;margin-bottom:22px}
+h2{font:400 clamp(24px,3vw,32px)/1.2 var(--serif)}
+.sec-h p{color:var(--muted);font-size:14px;max-width:46ch;text-align:right}
+.card{position:relative;display:block;text-decoration:none;color:#fff;border-radius:3px;overflow:hidden;background:var(--sand)}
+.card img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.035)}
+.card .ov{position:absolute;inset:auto 0 0 0;padding:52px 22px 20px;background:linear-gradient(180deg,transparent,rgba(26,25,22,.82));display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.card .t{display:block;font:400 24px/1.2 var(--serif)}
+.card .d{display:block;font-size:14px;opacity:.92;margin-top:4px;line-height:1.45}
+.go{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:rgba(247,244,238,.95);color:var(--ink);transition:transform .3s}
+.card:hover .go{transform:translateX(3px)}
+.go svg{width:20px;height:20px}
+.badge{position:absolute;top:16px;left:16px;font:600 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;background:rgba(247,244,238,.95);color:var(--ink);padding:6px 10px;border-radius:2px}
+.wide{aspect-ratio:2/1}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cta{margin:20px 0 56px;background:var(--sage-dd);color:var(--paper);border-radius:3px;padding:38px 36px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta h2{color:var(--paper)}.cta h2 em{color:var(--sage-l)}
+.cta p{color:#dfe4da;margin-top:6px;max-width:52ch}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--paper);color:var(--ink);text-decoration:none;font:500 15px var(--sans);padding:14px 22px;border-radius:3px;white-space:nowrap}
+.btn svg{width:20px;height:20px;fill:#25D366}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer b{color:var(--ink);font-weight:500}
+@media (max-width:900px){
+ .grid3{grid-template-columns:1fr;gap:18px}
+ .wide{aspect-ratio:4/3}
+ .sec-h{flex-direction:column;gap:6px}.sec-h p{text-align:left}
+ .hero{padding-top:40px;padding-bottom:16px}
+ .hdr-wa span{display:none}
+ .cta{padding:28px 24px}
+}
+@media (max-width:420px){.brand small{display:none}.wrap{padding:0 18px}}
+
+.hero h1{max-width:18ch}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.grid3 .card,.grid2 .card{aspect-ratio:10/7}
+.grid3 .card .ov{padding:44px 18px 16px}.grid3 .card .t{font-size:21px}
+.grid3 .go{width:40px;height:40px}
+.nota{color:var(--muted);font-size:13.5px;max-width:72ch;padding-bottom:8px}
+a:focus-visible{outline:3px solid var(--sage-d);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+@media (min-width:601px) and (max-width:900px){.grid3{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="brand" href="https://www.coletaengenharia.com" target="_blank" rel="noopener"><img src="logo.svg" alt=""><span><b>Coleta Engenharia</b><small>Projetos · Perícias · Laudos</small></span></a>
+ <a class="hdr-wa" href="https://wa.me/5533991298654?text=Ol%C3%A1%2C%20Rodrigo%21%20Vi%20o%20passeio%20360%C2%B0%20do%20Recanto%20Guadalupe%20e%20queria%20conversar%20sobre%20o%20projeto." target="_blank" rel="noopener">WhatsApp<span> do engenheiro</span></a>
+</div></header>
+<main>
+<div class="wrap hero">
+ <span class="kicker">Projeto arquitetônico e de interiores · Passeio 360°</span>
+ <h1>Recanto <em>Guadalupe</em></h1>
+ <p class="lead">Preparei um passeio virtual pela chácara inteira, para vocês andarem por cada espaço como se ela já estivesse pronta. Comecem pela entrada ou escolham um ambiente abaixo.</p>
+ <div class="how"><span><i>1</i>Toque no chão à frente para andar</span><span><i>2</i>Arraste para olhar em volta</span><span><i>3</i>Use a planta para mudar de lugar</span></div>
+</div>
+
+<section><div class="wrap">
+ <a class="card wide" href="tour/#chegada"><img src="capas/chegada.jpg" alt="Começar pela entrada" loading="lazy"><span class=badge>Passeio 360°</span><span class="ov"><span><span class="t">Começar pela entrada</span><span class="d">32 pontos de parada, todos ligados entre si</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-h"><h2>De dia e <em>à noite</em></h2><p>Na piscina, na área gourmet, na sala de TV e no quarto 1, toque em “Acender luzes” para ver o ambiente à noite.</p></div>
+ <div class="grid2"><a class="card " href="tour/#piscina-sul"><img src="capas/dia.jpg" alt="Piscina de dia" loading="lazy"><span class="ov"><span><span class="t">Piscina de dia</span><span class="d">Cascata, prainha e deck de madeira</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a><a class="card " href="tour/#piscina-sul-noite"><img src="capas/noite.jpg" alt="Piscina à noite" loading="lazy"><span class="ov"><span><span class="t">Piscina à noite</span><span class="d">Já com as luzes acesas</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-h"><h2>Lazer e <em>jardim</em></h2><p>Os espaços para receber a família e os amigos.</p></div>
+ <div class="grid3"><a class="card " href="tour/#gourmet"><img src="capas/gourmet.jpg" alt="Área gourmet" loading="lazy"><span class="ov"><span><span class="t">Área gourmet</span><span class="d">Ilha, churrasqueira e fogão a lenha</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a><a class="card " href="tour/#fogueira"><img src="capas/fogueira.jpg" alt="Roda de fogueira" loading="lazy"><span class="ov"><span><span class="t">Roda de fogueira</span><span class="d">Bancos em volta do fogo</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a><a class="card " href="tour/#deck-ipe"><img src="capas/ipe.jpg" alt="Deck do ipê" loading="lazy"><span class="ov"><span><span class="t">Deck do ipê</span><span class="d">Sofá sob a árvore</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-h"><h2>Dentro de <em>casa</em></h2><p>Os outros ambientes, como corredor, closet e despensa, estão no botão “Ambientes” do passeio.</p></div>
+ <div class="grid3"><a class="card " href="tour/#sala"><img src="capas/sala.jpg" alt="Sala de TV" loading="lazy"><span class="ov"><span><span class="t">Sala de TV</span><span class="d">Integrada à copa e à cozinha</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a><a class="card " href="tour/#copa"><img src="capas/cozinha.jpg" alt="Copa e cozinha" loading="lazy"><span class="ov"><span><span class="t">Copa e cozinha</span><span class="d">Ilha e armários até o teto</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a><a class="card " href="tour/#suite"><img src="capas/suite.jpg" alt="Suíte" loading="lazy"><span class="ov"><span><span class="t">Suíte</span><span class="d">Com closet e saída para a varanda</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a><a class="card " href="tour/#banho-suite"><img src="capas/banho.jpg" alt="Banho da suíte" loading="lazy"><span class="ov"><span><span class="t">Banho da suíte</span><span class="d">Espelho iluminado e box de vidro</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a><a class="card " href="tour/#quarto1"><img src="capas/quarto1.jpg" alt="Quarto 1" loading="lazy"><span class="ov"><span><span class="t">Quarto 1</span><span class="d">Porta de vidro para a varanda</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a><a class="card " href="tour/#quarto2"><img src="capas/quarto2.jpg" alt="Quarto 2" loading="lazy"><span class="ov"><span><span class="t">Quarto 2</span><span class="d">Porta de vidro para a varanda</span></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span></a></div>
+</div></section>
+
+<div class="wrap"><p class="nota">As imagens são ilustrativas e servem para vocês sentirem os espaços. Plantas, árvores, objetos e efeitos de luz podem variar. Para medidas e materiais, vale o projeto.</p><div class="cta">
+ <div><h2>O que <em>acharam?</em></h2><p>Contem o que mais gostaram e o que mudariam. Ajusto o projeto e atualizo o passeio neste mesmo link.</p></div>
+ <a class="btn" href="https://wa.me/5533991298654?text=Ol%C3%A1%2C%20Rodrigo%21%20Vi%20o%20passeio%20360%C2%B0%20do%20Recanto%20Guadalupe%20e%20queria%20conversar%20sobre%20o%20projeto." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6c-3-1.3-5-4.3-5.1-4.5-.2-.2-1.2-1.6-1.2-3.1s.8-2.2 1.1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4.1.1.1.8-.2 1.5z"/></svg>Falar no WhatsApp</a>
+</div></div>
+</main>
+<footer><div class="wrap">
+ <span><b>Rodrigo Coleta Rodrigues</b> · Engenheiro civil · CREA-MG 203064/D</span>
+ <span>Governador Valadares (MG) · <a href="https://www.coletaengenharia.com" target="_blank" rel="noopener">coletaengenharia.com</a></span>
+</div></footer>
+</body>
+</html>
